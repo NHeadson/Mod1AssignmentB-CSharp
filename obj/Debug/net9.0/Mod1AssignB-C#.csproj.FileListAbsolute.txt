@@ -1,0 +1,14 @@
+C:\Users\Nick's PC\OneDrive\Documents\.WCTC(CurrentWork)\MobileAppDev\Mod1AssignB-C#\bin\Debug\net9.0\Mod1AssignB-C#.exe
+C:\Users\Nick's PC\OneDrive\Documents\.WCTC(CurrentWork)\MobileAppDev\Mod1AssignB-C#\bin\Debug\net9.0\Mod1AssignB-C#.deps.json
+C:\Users\Nick's PC\OneDrive\Documents\.WCTC(CurrentWork)\MobileAppDev\Mod1AssignB-C#\bin\Debug\net9.0\Mod1AssignB-C#.runtimeconfig.json
+C:\Users\Nick's PC\OneDrive\Documents\.WCTC(CurrentWork)\MobileAppDev\Mod1AssignB-C#\bin\Debug\net9.0\Mod1AssignB-C#.dll
+C:\Users\Nick's PC\OneDrive\Documents\.WCTC(CurrentWork)\MobileAppDev\Mod1AssignB-C#\bin\Debug\net9.0\Mod1AssignB-C#.pdb
+C:\Users\Nick's PC\OneDrive\Documents\.WCTC(CurrentWork)\MobileAppDev\Mod1AssignB-C#\obj\Debug\net9.0\Mod1AssignB-C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nick's PC\OneDrive\Documents\.WCTC(CurrentWork)\MobileAppDev\Mod1AssignB-C#\obj\Debug\net9.0\Mod1AssignB-C#.AssemblyInfoInputs.cache
+C:\Users\Nick's PC\OneDrive\Documents\.WCTC(CurrentWork)\MobileAppDev\Mod1AssignB-C#\obj\Debug\net9.0\Mod1AssignB-C#.AssemblyInfo.cs
+C:\Users\Nick's PC\OneDrive\Documents\.WCTC(CurrentWork)\MobileAppDev\Mod1AssignB-C#\obj\Debug\net9.0\Mod1AssignB-C#.csproj.CoreCompileInputs.cache
+C:\Users\Nick's PC\OneDrive\Documents\.WCTC(CurrentWork)\MobileAppDev\Mod1AssignB-C#\obj\Debug\net9.0\Mod1AssignB-C#.dll
+C:\Users\Nick's PC\OneDrive\Documents\.WCTC(CurrentWork)\MobileAppDev\Mod1AssignB-C#\obj\Debug\net9.0\refint\Mod1AssignB-C#.dll
+C:\Users\Nick's PC\OneDrive\Documents\.WCTC(CurrentWork)\MobileAppDev\Mod1AssignB-C#\obj\Debug\net9.0\Mod1AssignB-C#.pdb
+C:\Users\Nick's PC\OneDrive\Documents\.WCTC(CurrentWork)\MobileAppDev\Mod1AssignB-C#\obj\Debug\net9.0\Mod1AssignB-C#.genruntimeconfig.cache
+C:\Users\Nick's PC\OneDrive\Documents\.WCTC(CurrentWork)\MobileAppDev\Mod1AssignB-C#\obj\Debug\net9.0\ref\Mod1AssignB-C#.dll
